@@ -1,0 +1,33 @@
+# .NET / C#
+bin/
+obj/
+out/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+*.trx
+*.coverage
+
+# Node / JS / TS
+node_modules/
+dist/
+build/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
