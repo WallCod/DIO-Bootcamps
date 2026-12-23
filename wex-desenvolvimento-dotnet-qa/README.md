@@ -14,7 +14,9 @@ Desafios práticos da trilha .NET e Qualidade de Software realizados na [Digital
 
 | Módulo | Desafio | Conceitos Aplicados | Pasta |
 | :--- | :--- | :--- | :--- |
-| Programação Orientada a Objetos | Criando um Sistema e Abstraindo um Celular com POO | Abstração, Herança, Encapsulamento, Polimorfismo e Testes Unitários | [`trilha-net-poo-desafio/`](./trilha-net-poo-desafio/) |
+| Fundamentos de C# | Sistema de Estacionamento | Coleções (`List<string>`), menu CLI, cálculos de tarifas e validação de entrada | [`trilha-net-fundamentos-desafio/`](./trilha-net-fundamentos-desafio/) |
+| Explorando a Linguagem C# | Sistema de Hospedagem de Hotel | Relacionamento entre entidades (`Pessoa`, `Suite`, `Reserva`), exceções, regras de desconto e xUnit | [`trilha-net-explorando-desafio/`](./trilha-net-explorando-desafio/) |
+| Programação Orientada a Objetos | Criando um Sistema e Abstraindo um Celular com POO | Abstração, Herança, Encapsulamento, Polimorfismo e xUnit | [`trilha-net-poo-desafio/`](./trilha-net-poo-desafio/) |
 
 ---
 
